@@ -1,0 +1,45 @@
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header__brand {
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--text-h);
+}
+
+.header__nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.header__nav a:hover {
+  color: var(--accent);
+}
+
+/* HOME */
+.home {
+  padding: 40px;
+}
+
+/* SEARCH BAR */
+.search-bar__input {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  width: 250px;
+}
+
+.search-bar__input:focus {
+  border-color: var(--accent);
+}
+
+/* NOT FOUND */
+.not-found {
+  padding: 40px;
+}
